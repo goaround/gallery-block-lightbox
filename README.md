@@ -2,8 +2,8 @@
 
 - Stable tag: trunk
 - Requires at least: 5.4
-- Tested up to: 7.0
-- Requires PHP: 5.3
+- Tested up to: 7.2
+- Requires PHP: 7.0
 - License: GPLv2 or later
 - License URI: http://www.gnu.org/licenses/gpl-2.0.html
 - Tags: gallery, image, lightbox, block, block editor
@@ -139,6 +139,13 @@ If you would like to have this as a default behaviour, go to `yourblog.com/wp-ad
 
 ## Changelog
 
+
+### 1.17.0
+
+- Updated with baguetteBox.js 1.13.0 (Simple RTL support, AVIF support)
+- Added ABSPATH check to pass Plugin Check test
+- Bumped PHP requirement from 5.3 to 7.0
+- Tested with WordPress 7.2 and PHP 8.4
 
 ### 1.16.1
 
